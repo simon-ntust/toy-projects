@@ -1,4 +1,4 @@
-# wbuffet-mentor
+# wbuffett-mentor
 
 A reproducible Buffett-style persona chatbot grounded in Berkshire Hathaway shareholder letters. It answers in a consistent first-person voice whether the user says "you" or "Buffett." The corpus is user supplied and excluded from Git. The chatbot is **an AI simulation**, not the real Warren Buffett, a prediction of his opinion, or investment advice.
 

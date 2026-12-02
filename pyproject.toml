@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "wbuffet-mentor"
+name = "wbuffett-mentor"
 version = "0.1.0"
 description = "Evidence-grounded RAG experiments over Berkshire shareholder letters"
 requires-python = ">=3.10"
