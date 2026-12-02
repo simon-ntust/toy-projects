@@ -1,4 +1,44 @@
-# wbuffett-mentor
+# RIP Warren Buffett
+
+Warren E. Buffett (1930–2026). [Berkshire Hathaway announced his passing on December 1, 2026](https://mail.berkshirehathaway.com/dec0126.pdf).
+
+```text
+                     :=*%%##**+.
+                 .=#%@@%%%%%@@@@*:
+                =%@@%%%%%#%%%%%@@@#-
+               *#@%#**#%%%%%%%%%%%%%#=
+              *%@#***##%%%%%%%####**#%*.
+             =%%%#%%%@%%%%%%%########*##-
+            -%@%%@@@@@%%%%%%%%%%#######**=.
+           .#%#@@@@@@@@@%@%%@%%%%####%%##*+=.
+           *%#@@@@@@@@@@@%%@@%%%%%#%%%%%##=++:
+          +%*%@@@@@@@@@@@@%@%%%%%%%%%%%%%%+-**=
+         =@#*@@@@@@@@@@@@@@%@@%%%%%%%%%%%%*-+**+.
+         *@%%@@%%%@@%%@%%%%%@%%%%%%%%%@%%%#+++*#*
+         =@%%%%#+++=+**#@**#*##+++*#%%@%%%%*+**##.
+          **##*+##*++-*#%*-:*++****++*@@@@%#***##-
+         -+*@%*-+--=++:-.-+ : :=====: ==**#%%####=
+         @#*@@%*#*++**#@#-#-..:--++*+-%#**##+**#*.
+        .%@*#@#@@%%%%#%%@+-*=-=+*#%#=*%%%@%#*#*=-
+         #%@%%####**%@%%%%:.---=***+#%%%#%%##%#+.
+         +@@@@@@%%*%@%%%%%%=.:-+*###@@%%%#%+*%++
+         :@@@@@@@#+*+*+*-:=#:-#%%%@@@@%%%#%+-#*:
+          @@@@@@**%%@%**#*+***%%%%@@%%%%##%#+%=
+          %@@@@*#@@@@%%%@%%%%%+#%%%%%@%%%%%##*
+          #@@@%#@@%%#*#***###%%+*%%%%%%%%##%%:
+          :%@@@%%@%%###********++%@@%%%%%**@+
+           -@@@*@@@%%##****#%*-*@@@%%%%##-.=
+            %@#%@@@@%#######%%+*@######*#
+            :@#@@@@@%#%%%%%%%%#+**#****#=
+             =%#%%%%##########********#*
+              +*+#**+++==+=+*+=+**#**#@.
+              +@##%#**+==+=+*+=+*#%%@@:
+              -@@@%%#*+++=++**+*#@@@%:
+```
+
+Terminal portrait adapted from a [public-domain 2010 White House photograph](https://commons.wikimedia.org/wiki/File:Warren_Buffett_in_2010_(cropped).jpg).
+
+## wbuffett-mentor
 
 A reproducible Buffett-style persona chatbot grounded in Berkshire Hathaway shareholder letters. It answers in a consistent first-person voice whether the user says "you" or "Buffett." The corpus is user supplied and excluded from Git. The chatbot is **an AI simulation**, not the real Warren Buffett, a prediction of his opinion, or investment advice.
 
