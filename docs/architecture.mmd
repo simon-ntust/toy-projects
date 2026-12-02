@@ -1,0 +1,21 @@
+flowchart TB
+    subgraph build["A. Prepare the knowledge base"]
+        letters["Shareholder letter text"] --> parser["Parse year and source URL"]
+        parser --> chunks["Overlapping text chunks"]
+        chunks --> fts[("SQLite FTS5 BM25 index")]
+        chunks -. "optional" .-> vectors[("Embedding file")]
+    end
+
+    subgraph query["B. Answer a question"]
+        user["User question"] --> ui["Local chat UI"]
+        ui --> retriever["Retriever"]
+        fts --> retriever
+        vectors -. "optional" .-> retriever
+        retriever --> evidence["Top-k excerpts"]
+        evidence --> context["Question + evidence"]
+        ui --> context
+        persona["Buffett-style persona rules"] --> model["Language model"]
+        context --> model
+        model --> check["Validate cited chunk IDs"]
+        check --> output["First-person answer and sources"]
+    end
