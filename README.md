@@ -1,4 +1,4 @@
-\# Destination Art Poster Generator
+# Destination Art Poster Generator
 
 
 
@@ -6,7 +6,7 @@ A local \*\*Streamlit\*\* web application for batch-generating minimalist, geome
 
 
 
-\## Features
+## Features
 
 
 
