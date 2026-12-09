@@ -1,0 +1,7 @@
+Operator: Amtrak
+Scope: Standard Flex fares in Coach, Acela Business, and Acela First Class; check the full policy for booking-specific exceptions.
+Source: https://www.amtrak.com/planning-booking/changes-refunds/refund-and-cancellation-policy.html
+Captured: 2026-11-24
+
+Refunds: Full refund to original form of payment with no fees if canceled before departure.
+Changes: No fee, difference in fare may apply.
