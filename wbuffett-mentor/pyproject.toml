@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wbuffett-mentor"
+version = "0.1.0"
+description = "Evidence-grounded RAG experiments over Berkshire shareholder letters"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dense = ["numpy>=1.26", "sentence-transformers>=3.0"]
+test = ["pytest>=8"]
+
+[project.scripts]
+buffett-rag = "buffett_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
